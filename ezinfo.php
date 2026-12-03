@@ -14,6 +14,8 @@ class bckernelmoduleoverrideInfo
         return array(
             'Name' => "<a href='https://github.com/brookinsconsulting/bckernelmoduleoverride'>BC Kernel Module Override</a>",
             'Version' => "0.1.1",
+            'Official status' => "Deprecated",
+            'Replaced by' => "kernel",
             'Copyright' => "Copyright (C) 1999 - 2017 <a href='http://brookinsconsulting.com'>Brookins Consulting</a> and eZ Systems AS",
             'Author' => "Brookins Consulting",
             'License' => "GNU General Public License"

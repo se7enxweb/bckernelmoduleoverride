@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/bckernelmoduleoverride",
     "description": "BC Kernel Module Override is a simple eZ Publish Platform (Legacy) kernel override extension which overrides the default ezmodule class to provide a simple feature it allows extension based module views to override default kernel module views. Great for advanced developers!",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [ "eZ Publish", "eZ Publish Legacy", "eZ Publish Platform", "kernel override", "class", "ezmodule", "extension", "module", "override" ],
     "homepage": "https://github.com/se7enxweb/bckernelmoduleoverride",
     "license": "GPL-2.0-or-later",
@@ -30,6 +30,7 @@
         "se7enxweb/ezpublish-legacy-installer": "*"
     },
     "extra": {
+        "exponential": { "status": "deprecated", "replaced-by": "kernel" },
         "ezpublish-legacy-extension-name": "bckernelmoduleoverride"
     }
 }
